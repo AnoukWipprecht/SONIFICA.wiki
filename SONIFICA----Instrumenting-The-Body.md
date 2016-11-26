@@ -12,4 +12,4 @@ Current hardware involves Arduino 101 with embedded Intel Curie,
 sensors and actuators. Experimentations through Teensy-Audio Shield 
 with help of Teensy creator Paul Stoffregen (PJRC.COM). And the use
 of a range of hardware from SparkFun (https://www.sparkfun.com/) and
-AdaFruit (https://www.adafruit.com/) to keep things accessible.  
+AdaFruit (https://www.adafruit.com/)  
